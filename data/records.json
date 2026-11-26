@@ -1029,6 +1029,218 @@
           }
         ]
       }
+    },
+    {
+      "id": "cameo-1980",
+      "title": "Cameosis",
+      "artist": "Cameo",
+      "year": 1980,
+      "label": "Chocolate City",
+      "catalog": "CCLP 2011 (comparable; exact pressing unverified)",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Funk",
+        "Soul"
+      ],
+      "price": 5,
+      "images": [
+        {
+          "src": "cameo_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "cameo_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "A 1980 Cameo album of funk and soul, including \"Shake Your Pants.\"",
+      "sleeveCondition": "G+ (photo estimate)",
+      "sleeveConditionNotes": "Edge wear, bottom fraying and corner scuffs.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve G+ (photo estimate). Vinyl not graded.",
+      "notes": "Edge wear, bottom fraying and corner scuffs.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Comparable US release median $7.25, checked Nov 26, 2026. Not a verified pressing match or condition-adjusted valuation. Asking price is provisional before shipping.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/5774123-Cameo-Cameosis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "freddie-1986",
+      "title": "Just Like the First Time",
+      "artist": "Freddie Jackson",
+      "year": 1986,
+      "label": "Capitol",
+      "catalog": "ST-12495 (comparable; exact pressing unverified)",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Soul",
+        "R&B"
+      ],
+      "price": 6,
+      "images": [
+        {
+          "src": "freddie_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "freddie_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "A 1986 soul and contemporary R&B album by Freddie Jackson.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Front title confirmed in a close crop. Previous Rock Me Tonight identification was incorrect. Moderate edge and corner wear.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "Front title confirmed in a close crop. Previous Rock Me Tonight identification was incorrect. Moderate edge and corner wear.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Comparable US release median $6.05, checked Nov 26, 2026. Not a verified pressing match or condition-adjusted valuation. Asking price is provisional before shipping.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/1137274-Freddie-Jackson-Just-Like-The-First-Time"
+          }
+        ]
+      }
+    },
+    {
+      "id": "commodores-1985",
+      "title": "Nightshift",
+      "artist": "Commodores",
+      "year": 1985,
+      "label": "Motown",
+      "catalog": "6124ML (comparable; exact pressing unverified)",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Soul",
+        "Funk"
+      ],
+      "price": 5,
+      "images": [
+        {
+          "src": "commodores_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "commodores_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "A 1985 Commodores soul album featuring the title track \"Nightshift.\"",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Edge chipping, corner wear and surface abrasions.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "Edge chipping, corner wear and surface abrasions.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Comparable US release median $4.08, checked Nov 26, 2026. Not a verified pressing match or condition-adjusted valuation. Asking price is provisional before shipping.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/3462615-Commodores-Nightshift"
+          }
+        ]
+      }
+    },
+    {
+      "id": "algreen-light-1985",
+      "title": "He Is the Light",
+      "artist": "Al Green",
+      "year": 1985,
+      "label": "A&M",
+      "catalog": "SP-5102 (comparable; exact pressing unverified)",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Gospel",
+        "Soul"
+      ],
+      "price": 5,
+      "images": [
+        {
+          "src": "algreen-light_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "algreen-light_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "A 1985 gospel and soul album by Al Green, produced by Willie Mitchell.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Front title confirmed from a close crop. Bottom seam rubbing and corner wear.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "Front title confirmed from a close crop. Bottom seam rubbing and corner wear.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Comparable US release median $4.96, checked Nov 26, 2026. Not a verified pressing match or condition-adjusted valuation. Asking price is provisional before shipping.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/581112-Al-Green-He-Is-The-Light"
+          }
+        ]
+      }
+    },
+    {
+      "id": "starpoint-1985",
+      "title": "Restless",
+      "artist": "Starpoint",
+      "year": 1985,
+      "label": "Elektra",
+      "catalog": "E1-60424 (comparable; exact pressing unverified)",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Funk",
+        "Disco",
+        "Pop"
+      ],
+      "price": 8,
+      "images": [
+        {
+          "src": "starpoint_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "starpoint_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "Electronic funk, synth-pop and disco from Starpoint, released in 1985.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Sealed per owner; original factory seal not independently verified. Shrink may hide sleeve wear. No sealed-copy pricing comparison verified.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "Sealed per owner; original factory seal not independently verified. Shrink may hide sleeve wear. No sealed-copy pricing comparison verified.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Comparable US release median $3.22, checked Nov 26, 2026. Not a verified pressing match or condition-adjusted valuation. Asking price is provisional before shipping.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/3350259-Starpoint-Restless"
+          }
+        ]
+      },
+      "sealed": "Per owner; factory seal not independently verified"
     }
   ]
 }
