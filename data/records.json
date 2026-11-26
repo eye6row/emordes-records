@@ -1,0 +1,252 @@
+{
+ "note": "All prices provisional asking prices, pending vinyl playback and runout checks.",
+ "records": [
+  {
+   "id": "marvin-gaye-live-1974",
+   "title": "Marvin Gaye Live!",
+   "artist": "Marvin Gaye",
+   "year": 1974,
+   "label": "Tamla",
+   "catalog": "T6-333S1",
+   "country": "US (Hollywood pressing per owner, runout not independently verified)",
+   "genres": [
+    "Soul",
+    "Funk"
+   ],
+   "condition": "Cover ring and edge wear. Vinyl ungraded.",
+   "price": 7,
+   "images": [
+    {
+     "src": "marvin_front.jpg",
+     "label": "Back cover (with tracklist strip)"
+    },
+    {
+     "src": "marvin_back.jpg",
+     "label": "Inner sleeve (boots)"
+    }
+   ],
+   "main": 0,
+   "notes": "No actual front cover photo yet. The main image is the back cover.",
+   "tracklist": [
+    {
+     "section": "The Beginning",
+     "tracks": [
+      "A1 Introduction",
+      "A2 Overture",
+      "A3 Trouble Man",
+      "A4 Inner City Blues (Make Me Wanna Holler)",
+      "A5 Distant Lover",
+      "A6 Jan"
+     ]
+    },
+    {
+     "section": "Fossil Medley",
+     "tracks": [
+      "B1a I'll Be Doggone",
+      "B1b Try It Baby",
+      "B1c Can I Get A Witness",
+      "B1d You're A Wonderful One",
+      "B1e Stubborn Kind of Fellow",
+      "B1f How Sweet It Is (To Be Loved By You)"
+     ]
+    },
+    {
+     "section": "Now",
+     "tracks": [
+      "B2 Let's Get It On",
+      "B3 What's Going On"
+     ]
+    }
+   ],
+   "research": {
+    "summary": "Discogs release 4913676: median $7.30, low $1.92, high $55. Search-indexed Nov 26 2026; direct Discogs page was bot-blocked.",
+    "links": [
+     {
+      "label": "Discogs release 4913676",
+      "url": "https://www.discogs.com/release/4913676-Marvin-Gaye-Marvin-Gaye-Live"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dazz-band-jukebox-1984",
+   "title": "Jukebox",
+   "artist": "Dazz Band",
+   "year": 1984,
+   "label": "Motown",
+   "catalog": "6117ML",
+   "country": "US",
+   "genres": [
+    "Funk",
+    "Disco",
+    "Electro"
+   ],
+   "condition": "Cover very good (per owner). Vinyl ungraded.",
+   "price": 6,
+   "images": [
+    {
+     "src": "dazz_front.jpg",
+     "label": "Front cover"
+    },
+    {
+     "src": "dazz_back.jpg",
+     "label": "Back cover"
+    }
+   ],
+   "main": 0,
+   "notes": "Barcode 0 5010-96117-1. Produced by Reggie Andrews and Bobby Harris.",
+   "tracklist": [
+    {
+     "section": "Side A",
+     "tracks": [
+      "A1 Let It All Blow",
+      "A2 Keep You Comin' Back For More",
+      "A3 She's The One",
+      "A4 Heartbeat"
+     ]
+    },
+    {
+     "section": "Side B",
+     "tracks": [
+      "B1 Dream Girl",
+      "B2 Undercover Lover",
+      "B3 I've Been Waiting",
+      "B4 Main Attraction",
+      "B5 So Much Love"
+     ]
+    }
+   ],
+   "research": {
+    "summary": "Discogs release 1383732: median $4.71, low $1.15, high $21.35. Search-indexed; direct fetch bot-blocked.",
+    "links": [
+     {
+      "label": "Discogs release 1383732",
+      "url": "https://www.discogs.com/release/1383732-Dazz-Band-Jukebox"
+     }
+    ]
+   }
+  },
+  {
+   "id": "manhattan-transfer-vocalese-1985",
+   "title": "Vocalese",
+   "artist": "The Manhattan Transfer",
+   "year": 1985,
+   "label": "Atlantic",
+   "catalog": "81266-1",
+   "country": "US (specific plant unverified)",
+   "genres": [
+    "Jazz",
+    "Vocal"
+   ],
+   "condition": "Shrink with hype sticker and Tower $7.99 price tag. Not claimed sealed. Vinyl ungraded.",
+   "price": 5,
+   "images": [
+    {
+     "src": "mt_vocalese_front.jpg",
+     "label": "Front cover"
+    },
+    {
+     "src": "mt_vocalese_back.jpg",
+     "label": "Shrink wrap, hype sticker and Tower tag"
+    }
+   ],
+   "main": 0,
+   "notes": "Shrink present, but it is not verified as factory sealed.",
+   "tracklist": [
+    {
+     "section": "Side A",
+     "tracks": [
+      "A1 That's Killer Joe",
+      "A2 Rambo",
+      "A3 Airegin",
+      "A4 To You",
+      "A5 (You Should) Meet Benny Bailey",
+      "A6 Another Night in Tunisia"
+     ]
+    },
+    {
+     "section": "Side B",
+     "tracks": [
+      "B1 Ray's Rockhouse",
+      "B2 Blee Blop Blues",
+      "B3 Oh Yes, I Remember Clifford",
+      "B4 Sing Joy Spring",
+      "B5 Move"
+     ]
+    }
+   ],
+   "research": {
+    "summary": "Comparable US releases. 1984680: median $1.73, high $11.24. 7359094: median $3.15, high $10.76.",
+    "links": [
+     {
+      "label": "Discogs release 1984680",
+      "url": "https://www.discogs.com/release/1984680-The-Manhattan-Transfer-Vocalese"
+     },
+     {
+      "label": "Discogs release 7359094",
+      "url": "https://www.discogs.com/release/7359094-The-Manhattan-Transfer-Vocalese"
+     }
+    ]
+   }
+  },
+  {
+   "id": "james-brown-bodyheat-1976",
+   "title": "Bodyheat",
+   "artist": "James Brown",
+   "year": 1976,
+   "label": "Polydor",
+   "catalog": "PD-1-6093",
+   "country": "US (plant unverified)",
+   "genres": [
+    "Funk",
+    "Soul"
+   ],
+   "condition": "Cover edge and ring wear. Vinyl ungraded.",
+   "price": 12,
+   "images": [
+    {
+     "src": "jb_bodyheat_front.jpg",
+     "label": "Front cover"
+    },
+    {
+     "src": "jb_bodyheat_back.jpg",
+     "label": "Back cover"
+    }
+   ],
+   "main": 0,
+   "notes": "",
+   "tracklist": [
+    {
+     "section": "Side A",
+     "tracks": [
+      "A1 Bodyheat",
+      "A2 Woman",
+      "A3 Kiss In 77"
+     ]
+    },
+    {
+     "section": "Side B",
+     "tracks": [
+      "B1 I'm Satisfied",
+      "B2 What The World Needs Now Is Love",
+      "B3 Wake Up And Give Yourself A Chance To Live",
+      "B4 Don't Tell It"
+     ]
+    }
+   ],
+   "research": {
+    "summary": "Discogs 433621 (Santa Maria): median $17.08, low $3.95, high $50. Discogs 7747964 (PRC): median $14.09, low $3.71, high $55.",
+    "links": [
+     {
+      "label": "Discogs release 433621",
+      "url": "https://www.discogs.com/release/433621-James-Brown-Bodyheat"
+     },
+     {
+      "label": "Discogs release 7747964",
+      "url": "https://www.discogs.com/release/7747964-James-Brown-Bodyheat"
+     }
+    ]
+   }
+  }
+ ]
+}

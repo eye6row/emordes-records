@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Records Archive · 777 Emordes Studio</title>
+<meta name="description" content="Vinyl records archive from 777 Emordes Studio.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bodoni+Moda:ital,wght@0,500;0,800;1,500&family=IBM+Plex+Mono:wght@400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head>
+<body><div class="grain" aria-hidden="true"></div>
+<header class="head"><div class="folio"><span>EMORDES / RECORDS</span><span id="count">00 RECORDS</span></div>
+<p class="script sub">the</p><h1 class="anton big">Records Archive</h1>
+<p class="tag lede">Used vinyl from 777 Emordes Studio. Prices are provisional asking prices. Nothing here has been playback graded.</p></header>
+<main>
+<section class="controls" aria-label="Search and filters">
+<label class="sr" for="q">Search by title or artist</label>
+<input id="q" type="search" placeholder="SEARCH TITLE OR ARTIST" autocomplete="off">
+<div class="row"><div><p class="tag small" id="gl">Genre (shows records matching any selected)</p><div id="chips" role="group" aria-labelledby="gl"></div></div>
+<div class="sortbox"><label class="tag small" for="sort">Sort</label><select id="sort">
+<option value="title-asc">Title A–Z</option><option value="title-desc">Title Z–A</option>
+<option value="year-asc">Year, oldest</option><option value="year-desc">Year, newest</option>
+<option value="price-asc">Price, low</option><option value="price-desc">Price, high</option></select></div></div>
+<p class="tag small" id="status" role="status" aria-live="polite"></p></section>
+<ul id="grid" class="grid"></ul><p id="empty" class="tag" hidden>No records match. Clear a filter or search.</p>
+</main>
+<footer class="foot tag small">All condition notes are honest and vinyl is ungraded and unplayed unless stated. Price research from Discogs statistics, see each record. © 777 Emordes Studio</footer>
+<dialog id="dlg" aria-labelledby="dt"><div class="dwrap"><button class="close" id="close" aria-label="Close">CLOSE ✕</button><div id="dbody"></div></div></dialog>
+<script src="app.js"></script></body></html>
