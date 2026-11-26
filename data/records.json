@@ -1,252 +1,1034 @@
 {
- "note": "All prices provisional asking prices, pending vinyl playback and runout checks.",
- "records": [
-  {
-   "id": "marvin-gaye-live-1974",
-   "title": "Marvin Gaye Live!",
-   "artist": "Marvin Gaye",
-   "year": 1974,
-   "label": "Tamla",
-   "catalog": "T6-333S1",
-   "country": "US (Hollywood pressing per owner, runout not independently verified)",
-   "genres": [
-    "Soul",
-    "Funk"
-   ],
-   "condition": "Cover ring and edge wear. Vinyl ungraded.",
-   "price": 7,
-   "images": [
+  "note": "USD asking prices before shipping. All prices provisional pending vinyl inspection and pressing checks. Sleeve grades are conservative photo estimates, not physical inspections. All vinyl is not graded. Shrink does not imply sealed.",
+  "records": [
     {
-     "src": "marvin_front.jpg",
-     "label": "Back cover (with tracklist strip)"
+      "id": "marvin-gaye-live-1974",
+      "title": "Marvin Gaye Live!",
+      "artist": "Marvin Gaye",
+      "year": 1974,
+      "label": "Tamla",
+      "catalog": "T6-333S1",
+      "country": "US (Hollywood pressing per owner, runout not independently verified)",
+      "genres": [
+        "Soul",
+        "Funk"
+      ],
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded. Cover ring and edge wear. ",
+      "price": 7,
+      "images": [
+        {
+          "src": "marvin_front.jpg",
+          "label": "Back cover (with tracklist strip)"
+        },
+        {
+          "src": "marvin_back.jpg",
+          "label": "Inner sleeve (boots)"
+        }
+      ],
+      "main": 0,
+      "notes": "No actual front cover photo yet. The main image is the back cover.",
+      "tracklist": [
+        {
+          "section": "The Beginning",
+          "tracks": [
+            "A1 Introduction",
+            "A2 Overture",
+            "A3 Trouble Man",
+            "A4 Inner City Blues (Make Me Wanna Holler)",
+            "A5 Distant Lover",
+            "A6 Jan"
+          ]
+        },
+        {
+          "section": "Fossil Medley",
+          "tracks": [
+            "B1a I'll Be Doggone",
+            "B1b Try It Baby",
+            "B1c Can I Get A Witness",
+            "B1d You're A Wonderful One",
+            "B1e Stubborn Kind of Fellow",
+            "B1f How Sweet It Is (To Be Loved By You)"
+          ]
+        },
+        {
+          "section": "Now",
+          "tracks": [
+            "B2 Let's Get It On",
+            "B3 What's Going On"
+          ]
+        }
+      ],
+      "research": {
+        "summary": "Discogs release 4913676: median $7.30, low $1.92, high $55. Search-indexed Nov 26 2026; direct Discogs page was bot-blocked.",
+        "links": [
+          {
+            "label": "Discogs release 4913676",
+            "url": "https://www.discogs.com/release/4913676-Marvin-Gaye-Marvin-Gaye-Live"
+          }
+        ]
+      },
+      "synopsis": "A live soul performance by Marvin Gaye, with a medley of earlier hits alongside material from his 1970s catalog.",
+      "sleeveCondition": "VG (photo estimate)",
+      "vinylCondition": "Not graded",
+      "sleeveConditionNotes": "Conservative photo-only estimate; seams and hidden wear have not been inspected."
     },
     {
-     "src": "marvin_back.jpg",
-     "label": "Inner sleeve (boots)"
+      "id": "dazz-band-jukebox-1984",
+      "title": "Jukebox",
+      "artist": "Dazz Band",
+      "year": 1984,
+      "label": "Motown",
+      "catalog": "6117ML",
+      "country": "US",
+      "genres": [
+        "Funk",
+        "Disco",
+        "Electro"
+      ],
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded. Cover very good (per owner). ",
+      "price": 6,
+      "images": [
+        {
+          "src": "dazz_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "dazz_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "notes": "Barcode 0 5010-96117-1. Produced by Reggie Andrews and Bobby Harris.",
+      "tracklist": [
+        {
+          "section": "Side A",
+          "tracks": [
+            "A1 Let It All Blow",
+            "A2 Keep You Comin' Back For More",
+            "A3 She's The One",
+            "A4 Heartbeat"
+          ]
+        },
+        {
+          "section": "Side B",
+          "tracks": [
+            "B1 Dream Girl",
+            "B2 Undercover Lover",
+            "B3 I've Been Waiting",
+            "B4 Main Attraction",
+            "B5 So Much Love"
+          ]
+        }
+      ],
+      "research": {
+        "summary": "Discogs release 1383732: median $4.71, low $1.15, high $21.35. Search-indexed; direct fetch bot-blocked.",
+        "links": [
+          {
+            "label": "Discogs release 1383732",
+            "url": "https://www.discogs.com/release/1383732-Dazz-Band-Jukebox"
+          }
+        ]
+      },
+      "synopsis": "Funk and electro-soul from Dazz Band, including \"Let It All Blow.\"",
+      "sleeveCondition": "VG (photo estimate)",
+      "vinylCondition": "Not graded",
+      "sleeveConditionNotes": "Conservative photo-only estimate; seams and hidden wear have not been inspected."
+    },
+    {
+      "id": "manhattan-transfer-vocalese-1985",
+      "title": "Vocalese",
+      "artist": "The Manhattan Transfer",
+      "year": 1985,
+      "label": "Atlantic",
+      "catalog": "81266-1",
+      "country": "US (specific plant unverified)",
+      "genres": [
+        "Jazz",
+        "Vocal"
+      ],
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded. Shrink with hype sticker and Tower $7.99 price tag. Not claimed sealed. ",
+      "price": 5,
+      "images": [
+        {
+          "src": "mt_vocalese_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "mt_vocalese_back.jpg",
+          "label": "Shrink wrap, hype sticker and Tower tag"
+        }
+      ],
+      "main": 0,
+      "notes": "Shrink present, but it is not verified as factory sealed.",
+      "tracklist": [
+        {
+          "section": "Side A",
+          "tracks": [
+            "A1 That's Killer Joe",
+            "A2 Rambo",
+            "A3 Airegin",
+            "A4 To You",
+            "A5 (You Should) Meet Benny Bailey",
+            "A6 Another Night in Tunisia"
+          ]
+        },
+        {
+          "section": "Side B",
+          "tracks": [
+            "B1 Ray's Rockhouse",
+            "B2 Blee Blop Blues",
+            "B3 Oh Yes, I Remember Clifford",
+            "B4 Sing Joy Spring",
+            "B5 Move"
+          ]
+        }
+      ],
+      "research": {
+        "summary": "Comparable US releases. 1984680: median $1.73, high $11.24. 7359094: median $3.15, high $10.76.",
+        "links": [
+          {
+            "label": "Discogs release 1984680",
+            "url": "https://www.discogs.com/release/1984680-The-Manhattan-Transfer-Vocalese"
+          },
+          {
+            "label": "Discogs release 7359094",
+            "url": "https://www.discogs.com/release/7359094-The-Manhattan-Transfer-Vocalese"
+          }
+        ]
+      },
+      "synopsis": "Vocal jazz arrangements and ensemble harmonies from The Manhattan Transfer.",
+      "sleeveCondition": "VG (photo estimate)",
+      "vinylCondition": "Not graded",
+      "sleeveConditionNotes": "Conservative photo-only estimate; seams and hidden wear have not been inspected."
+    },
+    {
+      "id": "james-brown-bodyheat-1976",
+      "title": "Bodyheat",
+      "artist": "James Brown",
+      "year": 1976,
+      "label": "Polydor",
+      "catalog": "PD-1-6093",
+      "country": "US (plant unverified)",
+      "genres": [
+        "Funk",
+        "Soul"
+      ],
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded. Cover edge and ring wear. ",
+      "price": 12,
+      "images": [
+        {
+          "src": "jb_bodyheat_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "jb_bodyheat_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "notes": "",
+      "tracklist": [
+        {
+          "section": "Side A",
+          "tracks": [
+            "A1 Bodyheat",
+            "A2 Woman",
+            "A3 Kiss In 77"
+          ]
+        },
+        {
+          "section": "Side B",
+          "tracks": [
+            "B1 I'm Satisfied",
+            "B2 What The World Needs Now Is Love",
+            "B3 Wake Up And Give Yourself A Chance To Live",
+            "B4 Don't Tell It"
+          ]
+        }
+      ],
+      "research": {
+        "summary": "Discogs 433621 (Santa Maria): median $17.08, low $3.95, high $50. Discogs 7747964 (PRC): median $14.09, low $3.71, high $55.",
+        "links": [
+          {
+            "label": "Discogs release 433621",
+            "url": "https://www.discogs.com/release/433621-James-Brown-Bodyheat"
+          },
+          {
+            "label": "Discogs release 7747964",
+            "url": "https://www.discogs.com/release/7747964-James-Brown-Bodyheat"
+          }
+        ]
+      },
+      "synopsis": "A 1970s James Brown album combining funk grooves and soul vocals.",
+      "sleeveCondition": "VG (photo estimate)",
+      "vinylCondition": "Not graded",
+      "sleeveConditionNotes": "Conservative photo-only estimate; seams and hidden wear have not been inspected."
+    },
+    {
+      "id": "mtume-1986",
+      "title": "Theater of the Mind",
+      "artist": "Mtume",
+      "year": 1986,
+      "label": "Epic",
+      "catalog": "FE 40262",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Funk",
+        "Soul"
+      ],
+      "price": 8,
+      "images": [
+        {
+          "src": "mtume_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "mtume_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "Electronic funk and soul from Mtume, released in 1986.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. Shrink and hype sticker present; not verified sealed.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "Shrink and hype sticker present; not verified sealed.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/932815-Mtume-Theater-Of-The-Mind"
+          }
+        ]
+      }
+    },
+    {
+      "id": "carwash-1976",
+      "title": "Car Wash (Original Motion Picture Soundtrack)",
+      "artist": "Rose Royce / Norman Whitfield",
+      "year": 1976,
+      "label": "MCA",
+      "catalog": "MCA2-6000",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Soul",
+        "Funk",
+        "Disco"
+      ],
+      "price": 9,
+      "images": [
+        {
+          "src": "carwash_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "carwash_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "A two-LP soundtrack to Car Wash, featuring music by Rose Royce and production by Norman Whitfield.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. Two-LP set. Disc count and surfaces require in-person inspection.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "Two-LP set. Disc count and surfaces require in-person inspection.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/492791-Norman-Whitfield-Car-Wash-Original-Motion-Picture-Soundtrack"
+          }
+        ]
+      }
+    },
+    {
+      "id": "booker-1968",
+      "title": "The Best of Booker T. & The M.G.s",
+      "artist": "Booker T. & The M.G.s",
+      "year": 1968,
+      "label": "Atlantic",
+      "catalog": "SD 8202",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Soul",
+        "Funk",
+        "Instrumental"
+      ],
+      "price": 8,
+      "images": [
+        {
+          "src": "booker_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "booker_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "A compilation of instrumental soul by Booker T. & The M.G.s.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. Release year refers to the album; exact pressing unverified.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "Release year refers to the album; exact pressing unverified.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/1863352-Booker-T-The-MGs-The-Best-Of-Booker-T-The-MGs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "herb-1980",
+      "title": "Beyond",
+      "artist": "Herb Alpert",
+      "year": 1980,
+      "label": "A&M",
+      "catalog": "SP 3717",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Jazz",
+        "Funk",
+        "Disco"
+      ],
+      "price": 5,
+      "images": [
+        {
+          "src": "herb_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "herb_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "A 1980 Herb Alpert album blending trumpet-led jazz, funk and disco.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. ",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/6637298-Herb-Alpert-Beyond"
+          }
+        ]
+      }
+    },
+    {
+      "id": "brass-1979",
+      "title": "Brass Construction 5",
+      "artist": "Brass Construction",
+      "year": 1979,
+      "label": "United Artists",
+      "catalog": "LT 977",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Funk",
+        "Soul",
+        "Disco"
+      ],
+      "price": 8,
+      "images": [
+        {
+          "src": "brass_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "brass_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "Horn-driven funk and disco from Brass Construction.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. ",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/224841-Brass-Construction-Brass-Construction-5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "midnight-1984",
+      "title": "Planetary Invasion",
+      "artist": "Midnight Star",
+      "year": 1984,
+      "label": "Solar",
+      "catalog": "60384-1",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Funk",
+        "Soul",
+        "Electro"
+      ],
+      "price": 8,
+      "images": [
+        {
+          "src": "midnight_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "midnight_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "Electronic funk and R&B from Midnight Star, released in 1984.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. ",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Retail comparable",
+            "url": "https://shop.strictlydiscs.com/products/midnight-star-planetary-invasion-lp"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rufus-1974",
+      "title": "Rufusized",
+      "artist": "Rufus featuring Chaka Khan",
+      "year": 1974,
+      "label": "ABC",
+      "catalog": "ABCD-837",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Funk",
+        "Soul"
+      ],
+      "price": 8,
+      "images": [
+        {
+          "src": "rufus_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "rufus_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "Funk and soul featuring Chaka Khan on lead vocals with Rufus.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. ",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/3382701-Rufus-Featuring-Chaka-Khan-Rufusized"
+          }
+        ]
+      }
+    },
+    {
+      "id": "algreen-1975",
+      "title": "Al Green Is Love",
+      "artist": "Al Green",
+      "year": 1975,
+      "label": "Hi",
+      "catalog": "SHL 32092",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Soul"
+      ],
+      "price": 10,
+      "images": [
+        {
+          "src": "algreen_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "algreen_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "A 1975 soul album by Al Green on Hi Records.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. ",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/1100237-Al-Green-Al-Green-Is-Love"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gospel-1985",
+      "title": "The All-Time Gospel Favorites, Album No. 2",
+      "artist": "Various Artists",
+      "year": 1985,
+      "label": "Suffolk",
+      "catalog": "SMI 1-61",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Gospel"
+      ],
+      "price": 5,
+      "images": [
+        {
+          "src": "gospel_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "gospel_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "A compilation of gospel recordings by various artists.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. The back advertises a different album; this item is Album No. 2.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "The back advertises a different album; this item is Album No. 2.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/3363676-Various-The-All-Time-Gospel-Favorites-Album-No-2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sheila-1985",
+      "title": "In Romance 1600",
+      "artist": "Sheila E.",
+      "year": 1985,
+      "label": "Paisley Park",
+      "catalog": "Not verified",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Funk",
+        "Soul",
+        "Pop"
+      ],
+      "price": 7,
+      "images": [
+        {
+          "src": "sheila_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "sheila_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "A 1985 Sheila E. album combining funk, pop and percussion-led dance music.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. Exact catalog and pressing not confirmed.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "Exact catalog and pressing not confirmed.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/435642-Sheila-E-In-Romance-1600"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gap-1980",
+      "title": "Gap Band III",
+      "artist": "The Gap Band",
+      "year": 1980,
+      "label": "Mercury",
+      "catalog": "Not verified",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Funk",
+        "Soul"
+      ],
+      "price": 10,
+      "images": [
+        {
+          "src": "gap_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "gap_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "Funk and soul from The Gap Band, released in 1980.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. Exact catalog and pressing not confirmed.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "Exact catalog and pressing not confirmed.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/168679-The-Gap-Band-Gap-Band-III"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deniece-1984",
+      "title": "Let's Hear It for the Boy (Extended Dance Remix)",
+      "artist": "Deniece Williams",
+      "year": 1984,
+      "label": "Columbia",
+      "catalog": "44-04988",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Soul",
+        "Disco",
+        "Pop"
+      ],
+      "price": 8,
+      "images": [
+        {
+          "src": "deniece_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "deniece_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "A 12-inch dance single of Deniece Williams's \"Let's Hear It for the Boy.\"",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. Sealed per owner. Factory seal not independently verified; vinyl not inspected.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "Sealed per owner. Factory seal not independently verified; vinyl not inspected.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/210091-Deniece-Williams-Lets-Hear-It-For-The-Boy-Extended-Dance-Remix"
+          }
+        ]
+      },
+      "sealed": "Per owner; factory seal not independently verified"
+    },
+    {
+      "id": "barry-1989",
+      "title": "The Man Is Back!",
+      "artist": "Barry White",
+      "year": 1989,
+      "label": "A&M",
+      "catalog": "SP 5256 (comparable; unverified on copy)",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Soul",
+        "Funk"
+      ],
+      "price": 7,
+      "images": [
+        {
+          "src": "barry_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "barry_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "A 1989 Barry White album featuring his bass vocals over contemporary R&B arrangements.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. Catalog matched to comparable release; exact pressing unverified.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "Catalog matched to comparable release; exact pressing unverified.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/2411134-Barry-White-The-Man-Is-Back"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tyrone-1979",
+      "title": "In the Mood with Tyrone Davis",
+      "artist": "Tyrone Davis",
+      "year": 1979,
+      "label": "Columbia",
+      "catalog": "JC 35723 (comparable)",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Soul",
+        "Funk",
+        "Disco"
+      ],
+      "price": 9,
+      "images": [
+        {
+          "src": "tyrone_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "tyrone_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "Soul and funk with disco touches, built around Tyrone Davis's R&B vocals and dance-oriented arrangements.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. Moderate-to-heavy ring wear, edge scuffs and bumped corners. Catalog from comparable release.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "Moderate-to-heavy ring wear, edge scuffs and bumped corners. Catalog from comparable release.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/15703800-Tyrone-Davis-In-The-Mood-With-Tyrone-Davis"
+          }
+        ]
+      }
+    },
+    {
+      "id": "temptations-1976",
+      "title": "Wings of Love",
+      "artist": "The Temptations",
+      "year": 1976,
+      "label": "Gordy",
+      "catalog": "G6-971S1",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Soul",
+        "Funk"
+      ],
+      "price": 3,
+      "images": [
+        {
+          "src": "temptations_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "temptations_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "A 1970s Temptations soul album with smooth group vocals and orchestral, funk-tinged arrangements.",
+      "sleeveCondition": "G+ (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. Heavy edge and surface wear, ring wear and corner chipping.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve G+ (photo estimate). Vinyl not graded.",
+      "notes": "Heavy edge and surface wear, ring wear and corner chipping.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/1066603-The-Temptations-Wings-Of-Love"
+          }
+        ]
+      }
+    },
+    {
+      "id": "billy-1984",
+      "title": "Suddenly",
+      "artist": "Billy Ocean",
+      "year": 1984,
+      "label": "Jive / Arista",
+      "catalog": "JL8-8213 (comparable)",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Soul",
+        "Pop",
+        "Disco"
+      ],
+      "price": 3,
+      "images": [
+        {
+          "src": "billy_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "billy_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "Synth-pop, disco and R&B crossover, including \"Caribbean Queen,\" \"Loverboy\" and the ballad \"Suddenly.\"",
+      "sleeveCondition": "F (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. Prominent deep creases, edge tears and yellowing. Catalog from comparable release.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve F (photo estimate). Vinyl not graded.",
+      "notes": "Prominent deep creases, edge tears and yellowing. Catalog from comparable release.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/555817-Billy-Ocean-Suddenly"
+          }
+        ]
+      }
+    },
+    {
+      "id": "52nd-1986",
+      "title": "Children of the Night",
+      "artist": "52nd Street",
+      "year": 1986,
+      "label": "10 Records / MCA",
+      "catalog": "MCA-5738",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Soul",
+        "Funk",
+        "Disco"
+      ],
+      "price": 8,
+      "images": [
+        {
+          "src": "52nd_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "52nd_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "British post-disco and soul with electronic boogie and dance-pop arrangements.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. Edge rubbing, corner dings and surface marks. Date varies between 1985 and 1986 by edition.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "Edge rubbing, corner dings and surface marks. Date varies between 1985 and 1986 by edition.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/781591-52nd-Street-Children-Of-The-Night"
+          }
+        ]
+      }
+    },
+    {
+      "id": "whispers-1984",
+      "title": "So Good",
+      "artist": "The Whispers",
+      "year": 1984,
+      "label": "Solar",
+      "catalog": "60356-1",
+      "country": "US (exact pressing unverified)",
+      "genres": [
+        "Soul",
+        "Funk",
+        "Disco"
+      ],
+      "price": 6,
+      "images": [
+        {
+          "src": "whispers_front.jpg",
+          "label": "Front cover"
+        },
+        {
+          "src": "whispers_back.jpg",
+          "label": "Back cover"
+        }
+      ],
+      "main": 0,
+      "synopsis": "Vocal-group R&B, funk and disco with close harmonies and bright 1980s production.",
+      "sleeveCondition": "VG (photo estimate)",
+      "sleeveConditionNotes": "Photo-only estimate. Torn, rumpled shrink, corner bends and damage at the open edge. Not sealed; shrink can hide additional wear.",
+      "vinylCondition": "Not graded",
+      "condition": "Sleeve VG (photo estimate). Vinyl not graded.",
+      "notes": "Torn, rumpled shrink, corner bends and damage at the open edge. Not sealed; shrink can hide additional wear.",
+      "tracklist": [],
+      "tracklistStatus": "Not verified from supplied photos.",
+      "research": {
+        "summary": "Provisional USD asking price before shipping. Comparable release, not a verified pressing match. Vinyl ungraded; price may change after inspection.",
+        "links": [
+          {
+            "label": "Discogs comparable release",
+            "url": "https://www.discogs.com/release/1631530-The-Whispers-So-Good"
+          }
+        ]
+      }
     }
-   ],
-   "main": 0,
-   "notes": "No actual front cover photo yet. The main image is the back cover.",
-   "tracklist": [
-    {
-     "section": "The Beginning",
-     "tracks": [
-      "A1 Introduction",
-      "A2 Overture",
-      "A3 Trouble Man",
-      "A4 Inner City Blues (Make Me Wanna Holler)",
-      "A5 Distant Lover",
-      "A6 Jan"
-     ]
-    },
-    {
-     "section": "Fossil Medley",
-     "tracks": [
-      "B1a I'll Be Doggone",
-      "B1b Try It Baby",
-      "B1c Can I Get A Witness",
-      "B1d You're A Wonderful One",
-      "B1e Stubborn Kind of Fellow",
-      "B1f How Sweet It Is (To Be Loved By You)"
-     ]
-    },
-    {
-     "section": "Now",
-     "tracks": [
-      "B2 Let's Get It On",
-      "B3 What's Going On"
-     ]
-    }
-   ],
-   "research": {
-    "summary": "Discogs release 4913676: median $7.30, low $1.92, high $55. Search-indexed Nov 26 2026; direct Discogs page was bot-blocked.",
-    "links": [
-     {
-      "label": "Discogs release 4913676",
-      "url": "https://www.discogs.com/release/4913676-Marvin-Gaye-Marvin-Gaye-Live"
-     }
-    ]
-   }
-  },
-  {
-   "id": "dazz-band-jukebox-1984",
-   "title": "Jukebox",
-   "artist": "Dazz Band",
-   "year": 1984,
-   "label": "Motown",
-   "catalog": "6117ML",
-   "country": "US",
-   "genres": [
-    "Funk",
-    "Disco",
-    "Electro"
-   ],
-   "condition": "Cover very good (per owner). Vinyl ungraded.",
-   "price": 6,
-   "images": [
-    {
-     "src": "dazz_front.jpg",
-     "label": "Front cover"
-    },
-    {
-     "src": "dazz_back.jpg",
-     "label": "Back cover"
-    }
-   ],
-   "main": 0,
-   "notes": "Barcode 0 5010-96117-1. Produced by Reggie Andrews and Bobby Harris.",
-   "tracklist": [
-    {
-     "section": "Side A",
-     "tracks": [
-      "A1 Let It All Blow",
-      "A2 Keep You Comin' Back For More",
-      "A3 She's The One",
-      "A4 Heartbeat"
-     ]
-    },
-    {
-     "section": "Side B",
-     "tracks": [
-      "B1 Dream Girl",
-      "B2 Undercover Lover",
-      "B3 I've Been Waiting",
-      "B4 Main Attraction",
-      "B5 So Much Love"
-     ]
-    }
-   ],
-   "research": {
-    "summary": "Discogs release 1383732: median $4.71, low $1.15, high $21.35. Search-indexed; direct fetch bot-blocked.",
-    "links": [
-     {
-      "label": "Discogs release 1383732",
-      "url": "https://www.discogs.com/release/1383732-Dazz-Band-Jukebox"
-     }
-    ]
-   }
-  },
-  {
-   "id": "manhattan-transfer-vocalese-1985",
-   "title": "Vocalese",
-   "artist": "The Manhattan Transfer",
-   "year": 1985,
-   "label": "Atlantic",
-   "catalog": "81266-1",
-   "country": "US (specific plant unverified)",
-   "genres": [
-    "Jazz",
-    "Vocal"
-   ],
-   "condition": "Shrink with hype sticker and Tower $7.99 price tag. Not claimed sealed. Vinyl ungraded.",
-   "price": 5,
-   "images": [
-    {
-     "src": "mt_vocalese_front.jpg",
-     "label": "Front cover"
-    },
-    {
-     "src": "mt_vocalese_back.jpg",
-     "label": "Shrink wrap, hype sticker and Tower tag"
-    }
-   ],
-   "main": 0,
-   "notes": "Shrink present, but it is not verified as factory sealed.",
-   "tracklist": [
-    {
-     "section": "Side A",
-     "tracks": [
-      "A1 That's Killer Joe",
-      "A2 Rambo",
-      "A3 Airegin",
-      "A4 To You",
-      "A5 (You Should) Meet Benny Bailey",
-      "A6 Another Night in Tunisia"
-     ]
-    },
-    {
-     "section": "Side B",
-     "tracks": [
-      "B1 Ray's Rockhouse",
-      "B2 Blee Blop Blues",
-      "B3 Oh Yes, I Remember Clifford",
-      "B4 Sing Joy Spring",
-      "B5 Move"
-     ]
-    }
-   ],
-   "research": {
-    "summary": "Comparable US releases. 1984680: median $1.73, high $11.24. 7359094: median $3.15, high $10.76.",
-    "links": [
-     {
-      "label": "Discogs release 1984680",
-      "url": "https://www.discogs.com/release/1984680-The-Manhattan-Transfer-Vocalese"
-     },
-     {
-      "label": "Discogs release 7359094",
-      "url": "https://www.discogs.com/release/7359094-The-Manhattan-Transfer-Vocalese"
-     }
-    ]
-   }
-  },
-  {
-   "id": "james-brown-bodyheat-1976",
-   "title": "Bodyheat",
-   "artist": "James Brown",
-   "year": 1976,
-   "label": "Polydor",
-   "catalog": "PD-1-6093",
-   "country": "US (plant unverified)",
-   "genres": [
-    "Funk",
-    "Soul"
-   ],
-   "condition": "Cover edge and ring wear. Vinyl ungraded.",
-   "price": 12,
-   "images": [
-    {
-     "src": "jb_bodyheat_front.jpg",
-     "label": "Front cover"
-    },
-    {
-     "src": "jb_bodyheat_back.jpg",
-     "label": "Back cover"
-    }
-   ],
-   "main": 0,
-   "notes": "",
-   "tracklist": [
-    {
-     "section": "Side A",
-     "tracks": [
-      "A1 Bodyheat",
-      "A2 Woman",
-      "A3 Kiss In 77"
-     ]
-    },
-    {
-     "section": "Side B",
-     "tracks": [
-      "B1 I'm Satisfied",
-      "B2 What The World Needs Now Is Love",
-      "B3 Wake Up And Give Yourself A Chance To Live",
-      "B4 Don't Tell It"
-     ]
-    }
-   ],
-   "research": {
-    "summary": "Discogs 433621 (Santa Maria): median $17.08, low $3.95, high $50. Discogs 7747964 (PRC): median $14.09, low $3.71, high $55.",
-    "links": [
-     {
-      "label": "Discogs release 433621",
-      "url": "https://www.discogs.com/release/433621-James-Brown-Bodyheat"
-     },
-     {
-      "label": "Discogs release 7747964",
-      "url": "https://www.discogs.com/release/7747964-James-Brown-Bodyheat"
-     }
-    ]
-   }
-  }
- ]
+  ]
 }
