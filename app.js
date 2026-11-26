@@ -26,7 +26,7 @@ $('#empty').hidden=l.length>0;$('#count').textContent=l.length+(l.length===1?' R
 ['#q','#pmin','#pmax'].forEach(s=>$(s).addEventListener('input',render));$('#sort').onchange=render;
 $('#clear').onclick=()=>{sel.clear();document.querySelectorAll('.gb').forEach(b=>b.setAttribute('aria-pressed','false'));$('#q').value='';$('#pmin').value='';$('#pmax').value='';render()};
 $('#ftoggle').onclick=e=>{const o=$('#fbody').classList.toggle('open');e.target.setAttribute('aria-expanded',o)};
-function doFlip(btn,r){const c=btn.closest('.well,.dwell');const f=c.classList.toggle('flipped');const v=views(r);const cur=v[f?1:0];btn.setAttribute('aria-pressed',f);
+function doFlip(btn,r){const c=btn.closest('.well,.dwell')||btn.parentElement.querySelector('.dwell');if(!c)return;const f=c.classList.toggle('flipped');const v=views(r);const cur=v[f?1:0];btn.setAttribute('aria-pressed',f);
 const lb=c.querySelector('.fl');if(lb)lb.textContent=cur.label;
 if(btn.classList.contains('flip'))btn.setAttribute('aria-label','Flip sleeve: '+r.title+'. Showing '+cur.label);return cur}
 const dlg=$('#dlg');let opener;
